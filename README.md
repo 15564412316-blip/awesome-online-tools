@@ -95,6 +95,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [ToolNest Image Tools](https://www.toolnestutility.com/p/image-tools-50-free-online-tools.html) — Free browser-based image tools for converting, resizing, cropping, compressing, rotating and editing images without installing additional software. _Free_
 - [MetaOut](https://metaout.com/) — Inspect and strip EXIF, GPS, C2PA and AI prompt metadata from photos, PDFs, Office files and MP3 audio locally in your browser. _Free_
 - [PicCalc](https://piccalc.com/) — Free image tools that run in your browser to convert formats, resize, compress and create ICO files locally without uploading your photos. _Free_
+- [VTT Token Studio](https://vtttoken.com/) — Browser-based tabletop RPG token maker with circular and hex frames, 1-inch printable sheet export, and transparent PNG/WebP output for Roll20, Foundry VTT and Owlbear Rodeo, processed locally with no sign-up. _Freemium_
 
 ### Finance Tools
 
